@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'dandelion_theme.dart';
 import 'student_crud_page.dart';
+import 'image_upload_page.dart';
 
 class DashboardPage extends StatelessWidget {
   final String username;
@@ -70,6 +71,18 @@ class DashboardPage extends StatelessWidget {
             title: 'Student Profile',
             subtitle: 'View your information and log out.',
             onTap: () => onNavigate?.call(3),
+          ),
+          const SizedBox(height: 20),
+          ElevatedButton.icon(
+            onPressed: () {
+              Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (context) => const ImageUploadPage(),
+                ),
+              );
+            },
+            icon: const Icon(Icons.cloud_upload),
+            label: const Text('Upload Image'),
           ),
         ],
       ),

@@ -18,12 +18,12 @@ class _SocialMediaPageState extends State<SocialMediaPage> {
   final List<Post> posts = [
     Post(
       username: 'JohnDoe',
-      caption: 'Enjoying the sunny weather! ☀️',
+      caption: 'Enjoying the sunny weather!',
       imageUrl: 'https://picsum.photos/id/20/900/1100',
     ),
     Post(
       username: 'JaneSmith',
-      caption: 'Just finished a great book. 📖',
+      caption: 'Just finished a great book.',
       imageUrl: 'https://picsum.photos/id/24/900/1100',
     ),
   ];
